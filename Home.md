@@ -61,6 +61,11 @@ Abnormal execution will be reported as an uncaught exception, or other managed m
 
 AFP count and AEP count will be enabled in CAST Dashboards.
 
+## Where to find the delta measure in TCC, CED, AED (ED) and AAD (HD)?
+
+TODO : How to access each of the page.
+TODO : Screen-shot with value high-light
+
 ## List of quality rules
 none
 
