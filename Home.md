@@ -63,8 +63,8 @@ AFP count and AEP count will be enabled in CAST Dashboards.
 
 ## Where to find the delta measure in TCC, CED, AED (ED) and AAD (HD)?
 
-TODO : How to access each of the page.
-TODO : Screen-shot with value high-light
+TODO : How to access each of the pages.
+TODO : Screen-shot with values highlighted
 
 ## List of quality rules
 none
@@ -73,8 +73,13 @@ none
 
 ## Version 5.0.5
 Initial version. Package initialization. Not for use.
-First functional version.
 
 ## Version 5.0.6
-Refined version. Tested in multiple environments.
+Integration tests on VM. Not for use.
+
+## Version 5.0.7
+Refined version.
+Moved 5 end point creation to application level (Update CAST KB wrappers)
+Tested on 7.3.6 and 8.2.5
+TCC config not included.
 
