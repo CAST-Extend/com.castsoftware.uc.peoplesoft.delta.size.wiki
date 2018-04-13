@@ -84,9 +84,16 @@ Tested on 7.3.6 and 8.2.5
 TCC config not included.
 
 ## Version 5.0.8
-Refined version. Still KO with 2 issues, 1 blocking in AMT saving.
+Refined version.
+Still KO with 2 issues, 1 blocking in AMT saving.
 
 ## Version 5.0.9
-Refined version. Enhanced logic for subgroups of objects.
+Refined version.
+Enhanced logic for subgroups of objects.
+Fixed issue with CRC out of range for type integer.
 Initial TCCsetup file.
+
+## Version 5.0.10
+TBD
+Final TCCsetup file.
 
