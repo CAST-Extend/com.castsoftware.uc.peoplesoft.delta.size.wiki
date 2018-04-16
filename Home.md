@@ -53,7 +53,28 @@ Location is in **LISA folder** and can be found from CAST MS task list as follow
 Then click on the link in **Statistics** panel, and check the log messages.
 ![Sample log with correct execution](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/ope_guide_appext_log_sample001.png)
 
-Normal log messages: TOBE listed here.
+Normal log messages:
+Identify the section with statistics:
+
+INFO:root:##########################################################################################
+INFO:root:STATISTICS for AIA expectation: Number of PeopleSoft objects loaded from KB : 486516
+INFO:root:STATISTICS for AIA expectation: Number of PeopleSoft objects having a checksum : 508
+INFO:root:STATISTICS for AIA expectation: Number of PeopleSoft objects having a szlastUpdDttm : 265347
+INFO:root:STATISTICS for AIA expectation: Number of PeopleSoft objects linked to an end point : 486008
+INFO:root:STATISTICS for AIA expectation: Number of PeopleSoft objects in GroupA : 35661
+INFO:root:STATISTICS for AIA expectation: Number of PeopleSoft objects in GroupB : 261275
+INFO:root:STATISTICS for AIA expectation: Number of PeopleSoft objects in GroupC : 172490
+INFO:root:STATISTICS for AIA expectation: Number of PeopleSoft objects in GroupD : 2456
+INFO:root:STATISTICS for AIA expectation: Number of PeopleSoft objects in GroupE : 14126
+INFO:root:STATISTICS for AIA expectation: Number of PeopleSoft objects not assigned to a group : 0
+INFO:root:##########################################################################################
+
+the above numbers show:
+- a large number of PeopleSoft objects loaded from KB : can vary from 400K to 2M+.    
+- a small number of eopleSoft objects having a checksum. This is OK for first execution. This extension will equip more objects with checksum, in order to determine the Added, Modified and Delete ones.    
+- variable numbers of PeopleSoft objects in GroupA to GroupE. Each group has a different size.   
+- Number of PeopleSoft objects not assigned to a group must be 0. If not the case, then please report the full log, so that the extension is fixed to include the missing object type(s).
+
 
 Abnormal execution will be reported as an uncaught exception, or other managed message.
 
