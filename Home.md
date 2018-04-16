@@ -94,6 +94,12 @@ Fixed issue with CRC out of range for type integer.
 Initial TCCsetup file.
 
 ## Version 5.0.10
-TBD
+version KO
+
+## Version 5.0.11
+Fix previous v5.0.10.
+
+## Version 5.0.12
+
 Final TCCsetup file.
 
