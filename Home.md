@@ -94,7 +94,8 @@ Fixed issue with CRC out of range for type integer.
 Initial TCCsetup file.
 
 ## Version 5.0.10
-version KO
+Upgrade to cast_upgrade_1_5_20
+**version KO**
 
 ## Version 5.0.11
 Fix previous v5.0.10.
