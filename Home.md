@@ -54,7 +54,7 @@ Then click on the link in **Statistics** panel, and check the log messages.
 ![Sample log with correct execution](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/ope_guide_appext_log_sample001.png)
 
 Normal log messages:
-Identify the section with statistics:
+Identify the section with **statistics**:
 
 INFO:root:##########################################################################################
 INFO:root:STATISTICS for AIA expectation: Number of PeopleSoft objects loaded from KB : 486516
@@ -71,12 +71,29 @@ INFO:root:######################################################################
 
 the above numbers show:
 - a large number of PeopleSoft objects loaded from KB : can vary from 400K to 2M+.    
-- a small number of eopleSoft objects having a checksum. This is OK for first execution. This extension will equip more objects with checksum, in order to determine the Added, Modified and Delete ones.    
+- a small number of PeopleSoft objects having a checksum. This is OK for first execution. This extension will equip more objects with checksum, in order to determine the Added, Modified and Delete ones.    
 - variable numbers of PeopleSoft objects in GroupA to GroupE. Each group has a different size.   
 - Number of PeopleSoft objects not assigned to a group must be 0. If not the case, then please report the full log, so that the extension is fixed to include the missing object type(s).
 
 
-Abnormal execution will be reported as an uncaught exception, or other managed message.
+Abnormal execution will be reported as an uncaught exception, or other managed message.     
+
+Sample of Traceback :
+WARNING:root:plugin has encountered the following error : Traceback (most recent call last):
+  File "D:\SOURCES\DEV\com.castsoftware.uc.peoplesoft.delta.size\lib_cast_upgrade_1_5_16.zip\lib_cast_upgrade_1_5_16\internal\find_plugins.py", line 68, in call_application_level_extensions
+    parameter._run_amt_saver()
+...
+  File "D:\SOURCES\chantiers\7.3.6\ThirdParty\Python34\lib\site-packages\pg8000\core.py", line 1761, in handle_messages
+    raise self.error
+pg8000.ProgrammingError: (b'ERROR', b'22003', b'value "4234319128" is out of range for type integer')
+INFO:root:Done running plugin com.castsoftware.uc.peoplesoft.delta.size.
+
+
+
+# Extension processing runtime
+
+The normal execution is expected between 300 and 500 seconds, that is **between 5 and 8 minutes.**
+Any low runtime should be considered as suspect.
 
 # What results can you expect?
 
