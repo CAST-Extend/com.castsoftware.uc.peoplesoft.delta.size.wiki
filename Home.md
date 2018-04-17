@@ -139,6 +139,9 @@ Upgrade to cast_upgrade_1_5_20
 Fix previous v5.0.10.
 
 ## Version 5.0.12
+Adding fix for SCRAIP-31740 - An artifact created using a Update CAST KB task is not visible in Enlighten until the task is executed twice.    
+specific .pck will replace the standard procedure CI_P_ADDOBJECT.
 
+Upside: 
 Final TCCsetup file.
 
