@@ -40,6 +40,21 @@ Note: a dependency has been set with com.castsoftware.peoplesoft.5.0.3, so you d
 
 Once registered, this extension is integrated to the normal process of a PeopleSoft analysis.
 Only **Manage Extension** is required on an existing triplet (Project triplet).
+Since v5.0.13, due to analysis level usage, additonal operations are needed:
+
+## Add a DMT package for analysis level trigger
+	Select folder Extensions\com.castsoftware.uc.peoplesoft.delta.measure\source_for_UA_AU
+	The file PeopleSoftDeltaSizeEndPointDefinition.nope will be analysed.
+
+## Add a User Defined Module, in addition to the 2 standard UDM, named xxx_Added and xxx_Modified.
+
+Name of the module: default or DeltaSizeModule    
+Filter name:default    
+Filter on object types    
+Select all 5 PSftDeltaSize object types     
+Save
+
+The aim of this module is to make the 5 End points part of the application. This is required for transaction identification.
 
 # Operation instructions
 
@@ -141,6 +156,12 @@ Fix previous v5.0.10.
 ## Version 5.0.12
 Adding fix for SCRAIP-31740 - An artifact created using a Update CAST KB task is not visible in Enlighten until the task is executed twice.    
 specific .pck will replace the standard procedure CI_P_ADDOBJECT.
+
+## Version 5.0.13
+Removed (commented out) above .pck    
+Moved to analysis level for End point creation.    
+New Configuration instructions (doc), for DMT package and UDM.
+
 
 Upside: 
 Final TCCsetup file.
