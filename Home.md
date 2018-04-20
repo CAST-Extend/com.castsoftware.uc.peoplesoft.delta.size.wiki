@@ -45,6 +45,7 @@ Since v5.0.13, due to analysis level usage, additonal operations are needed:
 ## Add a DMT package for analysis level trigger
 	Select folder Extensions\com.castsoftware.uc.peoplesoft.delta.measure\source_for_UA_AU
 	The file PeopleSoftDeltaSizeEndPointDefinition.nope will be analysed.
+![DMT packages for PeopleSoft analysis with Delta size](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.delta.size/blob/master/DMT%20packages%20for%20peoplesft.delta.size.png)
 
 ## Add a User Defined Module, in addition to the 2 standard UDM, named xxx_Added and xxx_Modified.
 
