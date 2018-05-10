@@ -7,12 +7,13 @@ The extension is published under GNU LGPL v3 open source license
 
 # Introduction
 
-This extension adds AFP and AEP metrics on top of a regular PeopleSoft analysis. Transactions are computed by Extension SDK running both at analysis and application levels. 
-PeopleSoft objects are linked to custom end points to materialize artificial transactiosn, and allow for functional size measure. However, the results is no OMG-compliant, since the Entry points are made of all PeopleSoft objects, by design.
+This extension adds productivity measurement on top of a regular PeopleSoft analysis. Specific transactions are computed by Extension SDK running both at analysis and application levels. 
+PeopleSoft objects are linked to custom end points to materialize artificial transactions, and allow for functional size measure. However, the result is a *custom measure**, named **PeopleSoft Delta Size*, since the Entry points are made of many PeopleSoft object types, by design.
 
 # CAST AIP compatibility
 
-This extension requires and depends on Technology Extension for PeopleSoft v5.0.x.
+This extension requires and depends on Technology Extension for PeopleSoft v5.0.x.     
+It will be compatible with PeopleSoft Analyzer v5.1.x.     
 Please refer to appropriate Technology Extension for PeopleSoft's version release notes: 
 [CASTAIPcompatibility](http://doc.castsoftware.com/display/DOCEXT/PeopleSoft+5.0+-+Release+Notes#PeopleSoft5.0-ReleaseNotes-CASTAIPcompatibility)
 
