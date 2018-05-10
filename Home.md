@@ -39,29 +39,39 @@ Note: a dependency has been set with com.castsoftware.peoplesoft.5.0.3, so you d
 # Configuration instructions
 
 Once registered, this extension is integrated to the normal process of a PeopleSoft analysis.
-Only **Manage Extension** is required on an existing triplet (Project triplet).
-Since v5.0.13, due to analysis level usage, additonal operations are needed:
+To start with, **Manage Extension** is required on an a new or existing triplet (**Project** triplet only).
+Since v5.0.13, additional operations are needed:
 
 ## Add a DMT package for analysis level trigger
 	Select folder Extensions\com.castsoftware.uc.peoplesoft.delta.measure\source_for_UA_AU
 	The file PeopleSoftDeltaSizeEndPointDefinition.nope will be analysed.
 ![DMT packages for PeopleSoft analysis with Delta size](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.delta.size/blob/master/DMT%20packages%20for%20peoplesft.delta.size.png)
 
-## Add a User Defined Module, in addition to the 2 standard UDM, named xxx_Added and xxx_Modified.
+## Add a User Defined Module, in addition to the 2 standard UDMs, named xxx_Added and xxx_Modified.
 
 Name of the module: default or DeltaSizeModule    
 Filter name:default    
 Filter on object types    
 Select all 5 PSftDeltaSize object types     
-Save
+Save    
 
 The aim of this module is to make the 5 End points part of the application. This is required for transaction identification.
+
+
+## In TCC, import the config file provided
+
+Current config file is located at Configuration\TCC\DeltaSize config - as run in test v1-v4 7-8May2018.TCCSetup
+
+For AIP 8.2.x, this operation is required to be performed manually.    
+For AIP 8.3.x, this operation is performed automatically, thansks to the Configuration\TCC naming convention. 
+
+
 
 # Operation instructions
 
 After each analysis, it is important to check manually (can be automated) the SDK application level log file.
 Only this file will tell if the specific processing has been performed correctly.
-The file name is **ApplicationExtensions.castlog**.
+The file name is **ApplicationExtensions.castlog**.    (name gets a timestamp for IP 8.3.x and above).
 Location is in **LISA folder** and can be found from CAST MS task list as follow:
 
 ![Select task corresponding to Application Level extensions execution](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/ope_guide_select_task_001.png)
@@ -108,17 +118,33 @@ INFO:root:Done running plugin com.castsoftware.uc.peoplesoft.delta.size.
 
 # Extension processing runtime
 
-The normal execution is expected between 300 and 500 seconds, that is **between 5 and 8 minutes.**
-Any low runtime should be considered as suspect.
+The normal execution time on a high-end laptop (Core i7) for a CRM application is between 300 and 500 seconds, that is **between 5 and 8 minutes.**
+Any lower runtime should be considered as suspect, and trigger inspection of the log.
+
 
 # What results can you expect?
 
-AFP count and AEP count will be enabled in CAST Dashboards.
+Delta size custom metric will be computed, using AEFP metrics as a placeholder.    
+Quality rules won't be affected.
 
-## Where to find the delta measure in TCC, CED, AED (ED) and AAD (HD)?
+## Where to find the delta measure in TCC, CED and AAD (HD)?
 
-TODO : How to access each of the pages.
-TODO : Screen-shot with values highlighted
+AEFP metrics are the placeholder. No specific AAD (HD) tile have been developed. This is not deemed possible, due to the nature of productivity measures : they are not simple metrics, they need a delta.     
+
+The AEFP metrics are also accessible from the various Dashboards supporting Functional Measures, provided the appropriate license key is set. 
+Please refer to the corresponding **End User Guides** in doc.castsoftware.com.
+
+Using ED from AIP 8.3.x : http://doc.castsoftware.com/display/DOC83/Health+Dashboard#HealthDashboard-Landingpage , see paragraph §Automated Enhancement Point.
+
+## How to query the AEFP metrics with the REST-API?
+
+Metrics :
+**10400** - Added AEFP
+**10410** - Deleted AEFP
+**10420** - Modified AEFP
+**10430** - AEFP (Total of AEFP for the application)
+
+URL: To be completed.
 
 ## List of quality rules
 none
@@ -164,8 +190,12 @@ Moved to analysis level for End point creation.
 New Configuration instructions (doc), for DMT package and UDM.
 
 ## Version 5.0.14
+Tests done on 5.0.13 : validated
+Final TCCsetup file in Configuration\TCC folder 
+New Configuration instructions (doc), for TCC import and default AEFP mode.
+Cleaning
 
 
 Upside:     
-Final TCCsetup file.
+maybe calibration of the 5 Data entities (#FTR, #DET).
 
