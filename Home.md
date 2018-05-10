@@ -75,10 +75,12 @@ Location is in **LISA folder** and can be found from CAST MS task list as follow
 ![Select task corresponding to Application Level extensions execution](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/ope_guide_select_task_001.png)
 
 Then click on the link in **Statistics** panel, and check the log messages.
-![Sample log with correct execution](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/ope_guide_appext_log_sample001.png)
+![Sample log with correct execution](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.delta.size/blob/master/EndApplicationLog.png)
 
 Normal log messages:
 Identify the section with **statistics**:
+
+![Sample log with correct execution](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.delta.size/blob/master/EndApplicationLogZoom.png)
 
 INFO:root:##########################################################################################
 INFO:root:STATISTICS for AIA expectation: Number of PeopleSoft objects loaded from KB : 486516
@@ -116,7 +118,7 @@ INFO:root:Done running plugin com.castsoftware.uc.peoplesoft.delta.size.
 
 # Extension processing runtime
 
-The normal execution time on a high-end laptop (Core i7) for a CRM application is between 300 and 500 seconds, that is **between 5 and 8 minutes.**
+The normal execution time on a high-end laptop (Core i7 2,30 GHz) for a CRM application is between 300 and 500 seconds, that is **between 5 and 8 minutes.**
 Any lower runtime should be considered as suspect, and trigger inspection of the log.
 
 
