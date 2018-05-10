@@ -30,9 +30,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 Select the following custom extension:
 
 **com.castsoftware.uc.peoplesoft.delta.size.5.0.x**, seen in Manage Extension dialog as:
-**Technology Extension For Peoplesoft - Delta size add-on**
-
-5.0.x
+**Peoplesoft Delta size**
 
 Note: a dependency has been set with com.castsoftware.peoplesoft.5.0.3, so you don't need to select the latter, it will be downloaded and installed automatically. This is to ensure com.castsoftware.uc.peoplesoft.delta.size is never installed alone.
 
@@ -63,7 +61,7 @@ The aim of this module is to make the 5 End points part of the application. This
 Current config file is located at Configuration\TCC\DeltaSize config - as run in test v1-v4 7-8May2018.TCCSetup
 
 For AIP 8.2.x, this operation is required to be performed manually.    
-For AIP 8.3.x, this operation is performed automatically, thansks to the Configuration\TCC naming convention. 
+For AIP 8.3.x, this operation is performed automatically, thanks to the Configuration\TCC naming convention. 
 
 
 
@@ -131,18 +129,18 @@ Quality rules won't be affected.
 
 AEFP metrics are the placeholder. No specific AAD (HD) tile have been developed. This is not deemed possible, due to the nature of productivity measures : they are not simple metrics, they need a delta.     
 
-The AEFP metrics are also accessible from the various Dashboards supporting Functional Measures, provided the appropriate license key is set. 
+The AEFP metrics are also accessible from the various Dashboards supporting Functional Measures, provided the appropriate license key is set.     
 Please refer to the corresponding **End User Guides** in doc.castsoftware.com.
 
-Using ED from AIP 8.3.x : http://doc.castsoftware.com/display/DOC83/Health+Dashboard#HealthDashboard-Landingpage , see paragraph §Automated Enhancement Point.
+Using HD of AIP 8.3.x : http://doc.castsoftware.com/display/DOC83/Health+Dashboard#HealthDashboard-Landingpage , see paragraph §Automated Enhancement Point.
 
 ## How to query the AEFP metrics with the REST-API?
 
-Metrics :
-**10400** - Added AEFP
-**10410** - Deleted AEFP
-**10420** - Modified AEFP
-**10430** - AEFP (Total of AEFP for the application)
+Metrics :    
+**10400** - Added AEFP    
+**10410** - Deleted AEFP    
+**10420** - Modified AEFP    
+**10430** - AEFP (Total of AEFP for the application)    
 
 URL: To be completed.
 
