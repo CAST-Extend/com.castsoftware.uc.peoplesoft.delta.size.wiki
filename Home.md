@@ -122,6 +122,25 @@ INFO:root:Done running plugin com.castsoftware.uc.peoplesoft.delta.size.
 The normal execution time on a high-end laptop (Core i7 2,30 GHz) for a CRM application is between 300 and 500 seconds, that is **between 5 and 8 minutes.**
 Any lower runtime should be considered as suspect, and trigger inspection of the log.
 
+# Troubleshooting
+
+## No custom objects in KB
+When the 5 custom objects are not created, the message can be seen in the log:
+_**Number of end points retrieved different from 5 : 0**_
+
+1. check correct installation of extension:
+select * from sys_package_version should list both PeopleSoft and PeopleSoft Delta Size extensions
+if not, rerun ServMan, Manage Extensions.
+
+1. check correct configuration of Analysis Unit:
+a custom AU should have been created manually see above.
+
+## The 5 custom objects have been created, but no transaction
+1. check correct configuration of the new User Defined Module, for delta size
+the 5 object should be made internal to the application.
+1. check correct definition of Entry point and Data entities in TCC
+the custom .tccsetup file should have been imported
+
 
 # What results can you expect?
 
