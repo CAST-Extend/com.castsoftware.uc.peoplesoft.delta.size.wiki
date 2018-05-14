@@ -51,6 +51,8 @@ Select **PsftDeltaSize** as Universal Language
 Select the folder containing file **PeopleSoftDeltaSizeEndPointDefinition.nope** provided in extension folder structure at com.castsoftware.uc.peoplesoft.delta.size.5.0.x\source_for_UA_AU
 Save
 
+![Manual Analysis Unit](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.delta.size/blob/master/Manual_AU_defined.png)
+
 ## 3. Add a User Defined Module, in addition to the 2 standard UDMs, named xxx_Added and xxx_Modified.
 
 Name of the module: default or DeltaSizeModule    
@@ -60,6 +62,8 @@ Select all 5 PSftDeltaSize object types
 Save    
 
 The aim of this module is to make the 5 End points part of the application. This is required for transaction identification.
+
+
 
 
 ## 4. In TCC, import the config file provided
