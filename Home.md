@@ -41,12 +41,17 @@ Once registered, this extension is integrated to the normal process of a PeopleS
 To start with, **Manage Extension** is required on an a new or existing triplet (**Project** triplet only).
 Since v5.0.13, additional operations are needed:
 
-## Add a DMT package for analysis level trigger
+## 1. Add a DMT package for analysis level trigger
 	Select folder Extensions\com.castsoftware.uc.peoplesoft.delta.measure\source_for_UA_AU
 	The file PeopleSoftDeltaSizeEndPointDefinition.nope will be analysed.
 ![DMT packages for PeopleSoft analysis with Delta size](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.delta.size/blob/master/DMT%20packages%20for%20peoplesft.delta.size.png)
 
-## Add a User Defined Module, in addition to the 2 standard UDMs, named xxx_Added and xxx_Modified.
+## 2. Add a Universal Analysis Unit, in addition to the 2 standard Analysis Units, Universal Import and PL/SQL analysis 
+Select PeopleSoft Delta Size as language
+Select the file **PeopleSoftDeltaSizeEndPointDefinition.nope** provided in extension folder structure at com.castsoftware.uc.peoplesoft.delta.size.5.0.x\source_for_UA_AU
+Save
+
+## 3. Add a User Defined Module, in addition to the 2 standard UDMs, named xxx_Added and xxx_Modified.
 
 Name of the module: default or DeltaSizeModule    
 Filter name:default    
@@ -57,7 +62,7 @@ Save
 The aim of this module is to make the 5 End points part of the application. This is required for transaction identification.
 
 
-## In TCC, import the config file provided
+## 4. In TCC, import the config file provided
 
 Current config file is located at Configuration\TCC\DeltaSize config - as run in test v1-v4 7-8May2018.TCCSetup
 
