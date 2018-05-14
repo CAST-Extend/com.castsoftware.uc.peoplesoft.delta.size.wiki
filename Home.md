@@ -47,10 +47,11 @@ Since v5.0.13, additional operations are needed:
 ![DMT packages for PeopleSoft analysis with Delta size](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.delta.size/blob/master/DMT%20packages%20for%20peoplesft.delta.size.png)
 
 ## 2. Add a Universal Analysis Unit, in addition to the 2 standard Analysis Units, Universal Import and PL/SQL analysis 
-Select **PsftDeltaSize** as Universal Language
-Select the folder containing file **PeopleSoftDeltaSizeEndPointDefinition.nope** provided in extension folder structure at com.castsoftware.uc.peoplesoft.delta.size.5.0.x\source_for_UA_AU
-Save
+Select **PsftDeltaSize** as Universal Language    
+Select the folder containing file **PeopleSoftDeltaSizeEndPointDefinition.nope** provided in extension folder structure at com.castsoftware.uc.peoplesoft.delta.size.5.0.x\source_for_UA_AU    
+Save    
 
+Scree-shot of the manual Analysis Unit:
 ![Manual Analysis Unit](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.delta.size/blob/master/Manual_AU_defined.png)
 
 ## 3. Add a User Defined Module, in addition to the 2 standard UDMs, named xxx_Added and xxx_Modified.
