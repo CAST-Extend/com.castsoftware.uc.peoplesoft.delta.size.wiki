@@ -13,9 +13,14 @@ PeopleSoft objects are linked to custom end points to materialize artificial tra
 # CAST AIP compatibility
 
 This extension requires and depends on Technology Extension for PeopleSoft v5.0.x.     
-It will be compatible with PeopleSoft Analyzer v5.1.x.     
+It is compatible with PeopleSoft Analyzer v5.1.x also.     
 Please refer to appropriate Technology Extension for PeopleSoft's version release notes: 
 [CASTAIPcompatibility](http://doc.castsoftware.com/display/DOCEXT/PeopleSoft+5.0+-+Release+Notes#PeopleSoft5.0-ReleaseNotes-CASTAIPcompatibility)
+
+Urgent notice on AIP compatibility:    
+  This extension (as well as PeopleSoft extension 5.1.4) requires a patch for a correct guid generation.     
+  On 8.2.5, this is 8.2.5.97.     
+  This fix will available on **AIP 8.2.13** and **AIP 8.3.6** and later release in respective branches.     
 
 # Supported DBMS servers
 
