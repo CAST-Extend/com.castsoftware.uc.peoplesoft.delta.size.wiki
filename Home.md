@@ -20,7 +20,7 @@ Please refer to appropriate Technology Extension for PeopleSoft's version releas
 Urgent notice on AIP compatibility:    
   This extension (as well as PeopleSoft extension 5.1.4) requires a patch for a correct guid generation.     
   On 8.2.5, this is 8.2.5.97.     
-  This fix will be available on **AIP 8.2.13** and **AIP 8.3.6** and later release in respective branches.     
+  This is now available since **AIP 8.2.13** and **AIP 8.3.6** and later releases in respective branches.     
 
 # Supported DBMS servers
 
