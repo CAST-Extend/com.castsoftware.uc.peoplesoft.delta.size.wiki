@@ -231,8 +231,8 @@ New Configuration instructions (doc), for TCC import and default AEFP mode.
 Cleaning
 
 ## Version 5.1.0
-upgrade to AIP 1.5.23      
-Filtering of objects tracked by this computation : only the 40 object types child of DisplayType are taken into account.    
+upgrade to API 1.5.23      
+Filtering of object types tracked by this computation : only the 40 object types child of DisplayType are taken into account.    
 This is merly all objects having code and associated to screen.     
 Code cleaning.     
 
