@@ -35,7 +35,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 Select the following custom extension:
 
-**com.castsoftware.uc.peoplesoft.delta.size.5.0.x**, seen in Manage Extension dialog as:
+**com.castsoftware.uc.peoplesoft.delta.size.5.1.x**, seen in Manage Extension dialog as:
 **Peoplesoft Delta size**
 
 Note: a dependency has been set with com.castsoftware.peoplesoft.5.0.3, so you don't need to select the latter, it will be downloaded and installed automatically. This is to ensure com.castsoftware.uc.peoplesoft.delta.size is never installed alone.
@@ -53,7 +53,7 @@ Since v5.0.13, additional operations are needed:
 
 ## 2. Add a Universal Analysis Unit, in addition to the 2 standard Analysis Units, Universal Import and PL/SQL analysis 
 Select **PsftDeltaSize** as Universal Language    
-Select the folder containing file **PeopleSoftDeltaSizeEndPointDefinition.nope** provided in extension folder structure at com.castsoftware.uc.peoplesoft.delta.size.5.0.x\source_for_UA_AU    
+Select the folder containing file **PeopleSoftDeltaSizeEndPointDefinition.nope** provided in extension folder structure at com.castsoftware.uc.peoplesoft.delta.size.5.1.x\source_for_UA_AU    
 Save    
 
 Scree-shot of the manual Analysis Unit:
@@ -230,7 +230,11 @@ Final TCCsetup file in Configuration\TCC folder
 New Configuration instructions (doc), for TCC import and default AEFP mode.
 Cleaning
 
+## Version 5.1.0
+Filtering of objects tracked by this computation : only the 40 object types child of DisplayType are taken into account.    
+This is merly all objects having code and associated to screen.     
 
 Upside:     
-maybe calibration of the 5 Data entities (#FTR, #DET).
+maybe calibration of the 5 Data entities (#FTR, #DET).     
+Adding a CRC for objects not yet taken into account (not having property PSoft_Object.szlastUpdDttm), using their name.     
 
