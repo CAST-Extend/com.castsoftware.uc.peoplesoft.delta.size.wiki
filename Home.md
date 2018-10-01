@@ -8,7 +8,7 @@ The extension is published under GNU LGPL v3 open source license
 # Introduction
 
 This extension adds productivity measurement on top of a regular PeopleSoft analysis. Specific transactions are computed by Extension SDK running both at analysis and application levels. 
-PeopleSoft objects are linked to custom end points to materialize artificial transactions, and allow for functional size measure. However, the result is a *custom measure**, named **PeopleSoft Delta Size*, since the Entry points are made of many PeopleSoft object types, by design.
+PeopleSoft objects are linked to custom end points to materialize artificial transactions, and allow for functional size measure. However, the result is a **custom measure**, named **PeopleSoft Delta Size**. This measure is custom and cannot compare with the traditional AEP, since the Entry points used for these artificial transactions are made of many PeopleSoft object types, by design.
 
 # CAST AIP compatibility
 
